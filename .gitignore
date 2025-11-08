@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+.venv/
+*.db
+*.db-shm
+*.db-wal
+runtime/shutdown.flag
+runtime/workers/*.pid
+.DS_Store
+*.zip
